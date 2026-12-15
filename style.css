@@ -28,19 +28,20 @@ body {
 .kanban-board-v1 .status>div {
     background: #e9eef4;
     padding: 14px;
+    border: 2px solid transparent;
     border-radius: 14px;
     transition: all 0.3s ease;
     overflow: hidden;
 }
 
-.kanban-board-v1 .status>div.drag-over {
-    border: 2px dashed red;
-    background-color: #eaf3ff;
-}
-
 .kanban-board-v1 .status>div:hover {
     background: #dbe7f7;
     border: 2px dashed #3b82f6;
+}
+
+.kanban-board-v1 .status>div.drag-over {
+    border: 2px dashed red;
+    background-color: #eaf3ff;
 }
 
 .kanban-board-v1 .status>div header {
