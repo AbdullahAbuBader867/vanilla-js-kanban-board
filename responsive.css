@@ -1,0 +1,19 @@
+/* Small and Medium devices */
+@media (max-width: 520px) {
+    .kanban-board-v1 .status {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (min-width: 520.98px) and (max-width: 991.98px) {
+    .kanban-board-v1 .status {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Large devices - Desktop (992px and above) */
+@media (min-width: 992px) {
+    .kanban-board-v1 .status {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}

@@ -1,0 +1,146 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #f0f4f8 !important;
+    min-height: 100vh;
+}
+
+.kanban-board-v1 {
+    padding: 28px;
+    font-family: 'Poppins', system-ui, sans-serif;
+}
+
+.kanban-board-v1 h1 {
+    font-size: 24px;
+    font-weight: 700;
+    color: #1f2937;
+}
+
+.kanban-board-v1 .status {
+    display: grid;
+    gap: 10px;
+}
+
+.kanban-board-v1 .status>div {
+    background: #e9eef4;
+    padding: 14px;
+    border-radius: 14px;
+    transition: all 0.3s ease;
+    overflow: hidden;
+}
+
+.kanban-board-v1 .status>div.drag-over {
+    border: 2px dashed red;
+    background-color: #eaf3ff;
+}
+
+.kanban-board-v1 .status>div:hover {
+    background: #dbe7f7;
+    border: 2px dashed #3b82f6;
+}
+
+.kanban-board-v1 .status>div header {
+    border-bottom: 1px solid #94a3b8;
+}
+
+.kanban-board-v1 .status>div header .card-title {
+    font-size: 15px;
+    font-weight: 600;
+    color: #1f2937;
+}
+
+.kanban-board-v1 .status>div header .count-badge {
+    background: #3b82f6;
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 2px 8px;
+    border-radius: 999px;
+}
+
+.kanban-board-v1 .status .drag-drop {
+    overflow-y: auto;
+    height: 17rem;
+}
+
+.kanban-board-v1 .status input::placeholder {
+    color: #8591a1;
+    font-size: 0.8em;
+}
+
+.kanban-board-v1 .status .drag-drop .card {
+    background: #ffffff;
+    padding: 0.5rem 2rem 0.5rem 0.5rem;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+    font-size: 14px;
+    color: #1f2937;
+    cursor: grab;
+}
+
+.kanban-board-v1 .status .drag-drop .card:active {
+    cursor: grabbing;
+    opacity: 0.5;
+}
+
+.kanban-board-v1 .status .drag-drop .card:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+.kanban-board-v1 .status .drag-drop .card button {
+    font-size: 14px;
+    color: #94a3b8;
+    background: transparent;
+    border: none;
+    top: 0.5rem;
+    right: 0.5rem;
+}
+
+.kanban-board-v1 .status .drag-drop .card button:hover {
+    color: #dc2626;
+}
+
+.kanban-board-v1 .add-card button {
+    padding: 0.5rem;
+}
+
+.kanban-board-v1 .task-general {
+    background: #ffffff;
+    padding: 1rem;
+    border-radius: 14px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+    margin-top: 1rem;
+}
+
+.kanban-board-v1 .task-general input {
+    padding: 10px 14px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+}
+
+.kanban-board-v1 .task-general input:focus {
+    box-shadow: 0 0 0 0.15rem rgba(59, 130, 246, 0.25);
+}
+
+.kanban-board-v1 .task-general button {
+    padding: 10px 20px;
+}
+
+.kanban-board-v1 .task-general button,
+.kanban-board-v1 .add-card button {
+    background: #3b82f6;
+    color: #ffffff;
+    font-weight: 600;
+    border-radius: 8px;
+    border: none;
+}
+
+.kanban-board-v1 .task-general button:hover,
+.kanban-board-v1 .add-card button:hover {
+    background: #2563eb;
+}

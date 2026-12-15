@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Kanban Board</title>
+        <!-- Add Icon Page Window -->
+        <link rel="icon" href="icon-page.png">
+        <!-- Add link Bootstrap -->
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
+        <!-- Add link Font Awesome -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <!-- Add File main style -->
+        <link rel="stylesheet" href="style.css">
+        <!-- Add File Responsive -->
+        <link rel="stylesheet" href="responsive.css">
+        <!-- Add Font Family -->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    </head>
+
+    <body class="d-flex align-items-center justify-content-center">
+
+        <main class="kanban-board-v1">
+            <div class="container">
+                <h1>Kanban Board <i class="fa-solid fa-clipboard-list"></i></h1>
+
+                <!-- Status  -->
+                <div class="status">
+                    <div class="to-do border-drag" data-status="Todo">
+                        <header class="d-flex justify-content-between px-2 pb-2">
+                            <h3 class="card-title">To Do</h3>
+                            <span class="count-badge" id="countToDo">0</span>
+                        </header>
+
+                        <!-- Display Tasks -->
+                        <div class="drag-drop mt-2">
+
+                        </div>
+
+                        <!-- form add new task -->
+                        <form class="add-card input-group my-2">
+                            <input type="text" class="form-control" id="inputToDo" placeholder="Input new card..." maxlength="100" autocomplete="off">
+                            <button type="submit" id="btnToDo" class="d-flex align-items-center gap-2">Add</button>
+                        </form>
+                    </div>
+                    <div class="in-progress border-drag" data-status="Inprogress">
+                        <header class="d-flex justify-content-between px-2 pb-2">
+                            <h3 class="card-title">In Progress</h3>
+                            <span class="count-badge" id="countInprogress">0</span>
+                        </header>
+
+                        <!-- Display Tasks -->
+                        <div class="drag-drop mt-2">
+
+                        </div>
+
+                        <!-- form add new task -->
+                        <form class="add-card input-group my-2">
+                            <input type="text" class="form-control" id="inputInprogress" placeholder="Input new card..." maxlength="100" autocomplete="off">
+                            <button type="submit" id="btnInprogress" class="d-flex align-items-center gap-2">Add</button>
+                        </form>
+                    </div>
+                    <div class="done border-drag" data-status="Done">
+                        <header class="d-flex justify-content-between px-2 pb-2">
+                            <h3 class="card-title">Done</h3>
+                            <span class="count-badge" id="countDone">0</span>
+                        </header>
+
+                        <!-- Display Tasks -->
+                        <div class="drag-drop mt-2">
+
+                        </div>
+
+                        <!-- form add new task -->
+                        <form class="add-card input-group my-2">
+                            <input type="text" class="form-control" id="inputDone" placeholder="Input new card..." maxlength="100" autocomplete="off">
+                            <button type="submit" id="btnDone" class="d-flex align-items-center gap-2">Add</button>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- form add new task -->
+                <form class="task-general input-group">
+                    <input type="text" class="form-control" id="inputCard" placeholder="Input new card..." maxlength="100" autocomplete="off">
+                    <button type="submit" id="btnNewCard" class="d-flex align-items-center gap-2"><i class="fa-solid fa-plus"></i>Add</button>
+                </form>
+            </div>
+        </main>
+
+        <!-- Add File Main JS -->
+        <script src="main.js"></script>
+    </body>
+</html>
